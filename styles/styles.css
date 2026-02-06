@@ -1,0 +1,110 @@
+* {
+    --cor-primaria: #0C0421;
+    --cor-secundaria: #4e75ff;
+    --cor-terciaria: #85a0ff;
+    --cor-quaternaria: #E8F5C8;
+    --cor-default: #CAD4FA;
+    --gradiente-primario: linear-gradient(180deg, #E8F5C8 0%, #FFFFFF 96.87%);
+    --gradiente-secundario: linear-gradient(180deg, rgba(255, 255, 255, 0.7) 0%, rgba(202, 212, 250, 0.3) 100%);
+    --ft-textos: 'Montserrat',
+        sans-serif;
+    --ft-titulos: 'Krona One',
+        sans-serif;
+
+
+
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    background: var(--gradiente-primario);
+    padding: 2rem;
+
+    & nav {
+
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 1.6rem;
+
+        & .linha {
+            border-top: 1px solid black;
+            width: 80%;
+
+        }
+
+        & ul {
+            display: inline-flex;
+            gap: 2rem;
+
+        }
+
+        & li {
+            list-style-type: none;
+        }
+
+        & a {
+            text-decoration: none;
+            color: var(--cor-primaria);
+            font-weight: 500;
+            font-family: var(--ft-textos);
+        }
+
+
+    }
+    #home {
+        max-width: 1040px;
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        & .textos-home {
+            max-width: 464px;
+            & h1 {
+                font-size: 42px;
+                color: var(--cor-primaria);
+                margin-bottom: 2rem;
+                font-family: var(--ft-titulos);
+
+                & span {
+                    color: var(--cor-secundaria);
+                }
+            }
+
+        }
+
+        .img-home {
+            max-width: 474px;
+            & img {
+                width: 100%;
+            }
+        }
+        .btn-main {
+            background: var(--cor-secundaria);
+            color: white;
+            border: none;
+            padding: 18px 55px 18px 55px;
+            border-radius: 45px;
+            font-family: var(--ft-textos);
+            font-weight: 600;
+            font-size: 18px;
+            
+        }
+    }
+    #nosso-espaco {
+        max-width: 1040px;
+        width: 80%;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    
+}
